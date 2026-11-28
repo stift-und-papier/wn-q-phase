@@ -105,7 +105,7 @@ function halbkreis(r) {
   });
   s += `<circle cx="${cx}" cy="${cy}" r="${ri - 10}" class="mitte-ring"/>
         <circle cx="${cx}" cy="${cy}" r="${ri - 22}" class="mitte"/>
-        <text x="${cx}" y="${cy - 2}" text-anchor="middle" class="mtitel">${esc(kurzname(r.name))}</text>
+        <text x="${cx}" y="${cy - 2}" text-anchor="middle" class="mtitel" style="font-size:${titelGroesse(kurzname(r.name))}px">${esc(kurzname(r.name))}</text>
         <text x="${cx}" y="${cy + 18}" text-anchor="middle" class="msub">RAHMENTHEMA ${nr2(r.nr)}</text>
         <g>${farben.slice(0, 5).map((f, i) => `<rect x="${cx - 24 + i * 10}" y="${cy + 28}" width="8" height="5" fill="${f}"/>`).join('')}</g>`;
   return s + '</svg>';
@@ -115,6 +115,8 @@ function legende(r) {
   return `<ol class="legende">${r.cluster.map((c, i) => `<li><a href="#${r.id}/${c.id}" class="${c.id === aktivCluster ? 'aktiv' : ''} ${c.modul === 'wahl' ? 'wahl' : 'pflicht'}">
     <span class="lnr2" style="color:${f[3]}">${nr2(i + 1)}</span><span><b>${esc(c.name)}</b><small>${anzahl(c.begriffe.length)} · ${c.modul === 'wahl' ? 'Wahl' : 'Pflicht'}</small></span></a></li>`).join('')}</ol>`;
 }
+// Lange Titel (z. B. LEBENSENTWÜRFE) kleiner setzen, damit sie in den inneren Kreis passen
+function titelGroesse(t) { return t.length > 11 ? Math.round((168 / t.length) * 10) / 10 : 15; }
 function kurzname(n) { return n.length > 12 ? n.split(' ')[0].toUpperCase() : n.toUpperCase(); }
 
 /* ---------- Ansichten ---------- */

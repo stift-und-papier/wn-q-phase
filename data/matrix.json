@@ -287,10 +287,44 @@
    "nr": 4,
    "name": "Lebensentwürfe",
    "farbe": "koralle",
-   "aktiv": false,
+   "aktiv": true,
    "pflichtmodul": "Sinn, Glück und Krisenerfahrungen",
    "wahlmodul": "",
-   "cluster": []
+   "cluster": [
+    {
+     "id": "glueck",
+     "name": "Glück",
+     "icon": "sonne",
+     "modul": "pflicht",
+     "begriffe": [
+      "glueck",
+      "eudaimonismus",
+      "hedonismus-epikur",
+      "stoa"
+     ]
+    },
+    {
+     "id": "sinn",
+     "name": "Sinn",
+     "icon": "kompass",
+     "modul": "pflicht",
+     "begriffe": [
+      "sinn",
+      "sinnkonzeptionen",
+      "postmoderne"
+     ]
+    },
+    {
+     "id": "krise",
+     "name": "Krise und Resilienz",
+     "icon": "welle",
+     "modul": "pflicht",
+     "begriffe": [
+      "krise",
+      "resilienz"
+     ]
+    }
+   ]
   }
  ],
  "begriffe": {
@@ -312,6 +346,16 @@
      "typ": "ab",
      "titel": "AB Ethik und Moral",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/02.%20AB%20-%20Ethik%20und%20Moral.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Moral vs. Ethik: Was ist der Unterschied?",
+     "url": "https://www.youtube.com/watch?v=bwmBW1Wne8M"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Was ist Ethik? (kurz)",
+     "url": "https://www.youtube.com/watch?v=o3vQs8s_Jko"
     }
    ]
   },
@@ -377,7 +421,13 @@
     "metaethik"
    ],
    "personen": [],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Normative Ethiken im Vergleich",
+     "url": "https://www.youtube.com/watch?v=hIkslKbk2xk"
+    }
+   ]
   },
   "metaethik": {
    "name": "Metaethik",
@@ -413,6 +463,11 @@
      "typ": "tb",
      "titel": "TB Formen des Utilitarismus",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/04.%20TB%20-%20Formen%20des%20Utilitarismus.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Das Ergebnis zählt: Konsequentialistische Ethik",
+     "url": "https://www.youtube.com/watch?v=V8uMh506nps"
     }
    ]
   },
@@ -455,6 +510,16 @@
      "typ": "video",
      "titel": "Utilitarismus einfach erklärt (Studyflix)",
      "url": "https://studyflix.de/allgemeinwissen/utilitarismus-6145"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Moralisch gut = nützlich? Einführung in den Utilitarismus",
+     "url": "https://www.youtube.com/watch?v=mGSfSBnU-io"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Stärken und Schwächen des Utilitarismus",
+     "url": "https://www.youtube.com/watch?v=5hJGz5Bwxyk"
     }
    ]
   },
@@ -476,6 +541,11 @@
      "typ": "tb",
      "titel": "TB Formen des Utilitarismus",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/04.%20TB%20-%20Formen%20des%20Utilitarismus.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Handlungs- vs. Regelutilitarismus mit Fallbeispielen",
+     "url": "https://www.youtube.com/watch?v=OmlcRd7LBFg"
     }
    ]
   },
@@ -502,6 +572,16 @@
      "typ": "tb",
      "titel": "TB Formen des Utilitarismus",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/04.%20TB%20-%20Formen%20des%20Utilitarismus.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Mill: Der qualitative Utilitarismus",
+     "url": "https://www.youtube.com/watch?v=UUiAq0JNCks"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Peter Singer: Präferenzutilitarismus und Person-Begriff",
+     "url": "https://www.youtube.com/watch?v=OEbA-ZXDDYk"
     }
    ]
   },
@@ -537,6 +617,11 @@
      "typ": "ab",
      "titel": "AB Kritik am hedonistischen Kalkül",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/07.%20AB%20-%20%20Kritik%20am%20Hedonistischen%20Kalk%C3%BCl.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Lässt sich Glück berechnen? Bentham und das hedonistische Kalkül",
+     "url": "https://www.youtube.com/watch?v=Xk2-6vinjHs"
     }
    ]
   },
@@ -577,6 +662,16 @@
      "typ": "tb",
      "titel": "TB Kants Pflichtethik",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/08.%20TB%20-%20Pflichtethik.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Handeln aus Pflicht: Deontologische Ethik",
+     "url": "https://www.youtube.com/watch?v=eSp_kDSMU1A"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Kant: Grundlagen seiner Ethik",
+     "url": "https://www.youtube.com/watch?v=iUp-mIXUfbQ"
     }
    ]
   },
@@ -611,6 +706,16 @@
      "typ": "ab",
      "titel": "Text: Der gute Wille und die Menschheit-Zweck-Formel",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/08.%20TB-%20Menscheits-Zweck-Formel.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Kant: Guter Wille und Handlungsarten",
+     "url": "https://www.youtube.com/watch?v=HSF7KsXnOaI"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Kant kompakt: Der gute Wille",
+     "url": "https://www.youtube.com/watch?v=ddoKpFqK7Po"
     }
    ]
   },
@@ -646,6 +751,16 @@
      "typ": "video",
      "titel": "Video: Kants kategorischer Imperativ",
      "url": "https://www.youtube.com/watch?v=6DtchCPwpHI"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Kant: Der kategorische Imperativ (Universalisierungsformel)",
+     "url": "https://www.youtube.com/watch?v=UGCrD3uQ5ck"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Kant kompakt: Hypothetische vs. kategorischer Imperativ",
+     "url": "https://www.youtube.com/watch?v=ror3FR1Wi4o"
     }
    ]
   },
@@ -668,6 +783,11 @@
      "typ": "ab",
      "titel": "AB Kategorischer Imperativ",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/08.%20AB%20-%20Kategorischer%20Imperativ.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Kant kompakt: Maximen",
+     "url": "https://www.youtube.com/watch?v=eoPNpCuwdLU"
     }
    ]
   },
@@ -698,6 +818,11 @@
      "typ": "ab",
      "titel": "Text: Der gute Wille und die Menschheit-Zweck-Formel",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/08.%20TB-%20Menscheits-Zweck-Formel.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Kant kompakt: Menschenwürde und Zweck-an-sich-Formel",
+     "url": "https://www.youtube.com/watch?v=izHnoPf1-VI"
     }
    ]
   },
@@ -762,7 +887,13 @@
    "personen": [
     "aristoteles"
    ],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Der Charakter zählt: Tugendethik",
+     "url": "https://www.youtube.com/watch?v=tFldb1j09lI"
+    }
+   ]
   },
   "eudaimonia": {
    "name": "Eudaimonia (Glückseligkeit)",
@@ -781,7 +912,13 @@
    "personen": [
     "aristoteles"
    ],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Aristoteles: Eudaimonia als höchstes Lebensziel",
+     "url": "https://www.youtube.com/watch?v=uYjR6BTsiiA"
+    }
+   ]
   },
   "tugenden": {
    "name": "Ethische und dianoetische Tugenden",
@@ -817,7 +954,13 @@
    "personen": [
     "aristoteles"
    ],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Aristoteles: Tugend als Mitte (Mesoteslehre)",
+     "url": "https://www.youtube.com/watch?v=DJ0mWTSihGQ"
+    }
+   ]
   },
   "kardinaltugenden": {
    "name": "Kardinaltugenden",
@@ -836,7 +979,13 @@
     "platon",
     "aristoteles"
    ],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Platon: Tugendethik",
+     "url": "https://www.youtube.com/watch?v=yaBdTRV8lRk"
+    }
+   ]
   },
   "beginn-leben": {
    "name": "Beginn des menschlichen Lebens",
@@ -892,6 +1041,11 @@
      "typ": "ab",
      "titel": "AB SKIP-Argumente",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/10.%20AB%20-%20SKIP-Argumente.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Die SKIP-Argumente und ihre Kritik",
+     "url": "https://www.youtube.com/watch?v=Y_xUGozo8rI"
     }
    ]
   },
@@ -916,6 +1070,11 @@
      "typ": "ab",
      "titel": "AB SKIP-Argumente",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/10.%20AB%20-%20SKIP-Argumente.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Peter Singer: Präferenzutilitarismus und Person-Begriff",
+     "url": "https://www.youtube.com/watch?v=OEbA-ZXDDYk"
     }
    ]
   },
@@ -992,7 +1151,13 @@
     "abbruch"
    ],
    "personen": [],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Dammbruch-Argument (Slippery Slope)",
+     "url": "https://www.youtube.com/watch?v=2nhFgLPrMfQ"
+    }
+   ]
   },
   "abbruch": {
    "name": "Schwangerschaftsabbruch: Rechtslage (§§ 218, 219 StGB)",
@@ -1033,6 +1198,11 @@
      "typ": "web",
      "titel": "Positionen und Argumente (bpb)",
      "url": "https://www.bpb.de/themen/umwelt/bioethik/159793/schwangerschaftsabbruch/"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Judith Jarvis Thomson: Eine Verteidigung der Abtreibung",
+     "url": "https://www.youtube.com/watch?v=aOzwut-FoyY"
     }
    ]
   },
@@ -1101,6 +1271,11 @@
      "typ": "video",
      "titel": "Video: Sterbehilfe in Deutschland (bpb)",
      "url": "https://www.bpb.de/mediathek/video/244981/sterbehilfe-in-deutschland-zwischen-selbstbestimmung-und-gesellschaftlicher-verantwortung/"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Die 4 Prinzipien der Medizinethik (Beauchamp und Childress)",
+     "url": "https://www.youtube.com/watch?v=-86N4JOX4NE"
     }
    ]
   },
@@ -1219,7 +1394,18 @@
     "mzf"
    ],
    "personen": [],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Forschungsfreiheit vs. Verantwortung",
+     "url": "https://www.youtube.com/watch?v=uLc1rRl47Xs"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Klassische Positionen der Medizinethik",
+     "url": "https://www.youtube.com/watch?v=IhJXXgFsiog"
+    }
+   ]
   },
   "genom-editierung": {
    "name": "Genom-Editierung (CRISPR/Cas9)",
@@ -1309,7 +1495,13 @@
     "abbruch"
    ],
    "personen": [],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Die SKIP-Argumente und ihre Kritik (mit Embryonenschutzgesetz)",
+     "url": "https://www.youtube.com/watch?v=Y_xUGozo8rI"
+    }
+   ]
   },
   "anthropologie": {
    "name": "Anthropologie",
@@ -1485,6 +1677,16 @@
      "typ": "ab",
      "titel": "AB Anthropologie im Wandel der Zeiten",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/01.Anthropologie/03.%20AB%20-%20Anthropologie%20im%20Wandel%20der%20Zeiten.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Aristoteles: Welt- und Menschenbild",
+     "url": "https://www.youtube.com/watch?v=rdWhGEXY7w8"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Kant kompakt: Menschenbild",
+     "url": "https://www.youtube.com/watch?v=-p4e_MiceWI"
     }
    ]
   },
@@ -1620,6 +1822,16 @@
      "typ": "ab",
      "titel": "AB Dualismus (Platon, Descartes)",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/01.Anthropologie/04.%20AB%20-%20Dualismus.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Platon: Seelenlehre",
+     "url": "https://www.youtube.com/watch?v=VOfJPSAbDUU"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Aristoteles: Seelenlehre",
+     "url": "https://www.youtube.com/watch?v=oWeOvCYb_XQ"
     }
    ]
   },
@@ -1698,6 +1910,16 @@
      "typ": "tb",
      "titel": "TB Determinismus: Ist der Mensch frei?",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/01.Anthropologie/07.%20TB%20-%20Neurologischer%20Determinismus.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Was bedeutet Freiheit? Freiheitsbegriffe",
+     "url": "https://www.youtube.com/watch?v=mxwfpW4OH44"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Was ist Handlungsfreiheit?",
+     "url": "https://www.youtube.com/watch?v=A5bIB2zMgQg"
     }
    ]
   },
@@ -1716,7 +1938,13 @@
     "libet"
    ],
    "personen": [],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Was ist Willensfreiheit?",
+     "url": "https://www.youtube.com/watch?v=C91pFwSbr4k"
+    }
+   ]
   },
   "determinismus": {
    "name": "Determinismus",
@@ -1746,6 +1974,11 @@
      "typ": "ab",
      "titel": "AB Sind wir Sklaven unserer Neuronen?",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/01.Anthropologie/07.%20AB%20-%20Neurologischer%20Determinismus.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Ist alles vorherbestimmt? Der Determinismus und seine Kritik",
+     "url": "https://www.youtube.com/watch?v=EeaXYv_TY0s"
     }
    ]
   },
@@ -1762,7 +1995,13 @@
     "willensfreiheit"
    ],
    "personen": [],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Haben wir einen freien Willen? Der Libertarismus und seine Kritik",
+     "url": "https://www.youtube.com/watch?v=QQVF4AXYhaI"
+    }
+   ]
   },
   "kompatibilismus": {
    "name": "Kompatibilismus",
@@ -1787,6 +2026,11 @@
      "typ": "ab",
      "titel": "AB Neurobiologischer Determinismus auf dem Prüfstand",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/01.Anthropologie/09.%20AB%20-%20Neuorbiologischer%20Determinismus%20auf%20dem%20Pru%CC%88fstand.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Sind Determinismus und Willensfreiheit vereinbar? Kompatibilismus",
+     "url": "https://www.youtube.com/watch?v=zLLS7JgOj-o"
     }
    ]
   },
@@ -2138,6 +2382,11 @@
      "typ": "web",
      "titel": "Strafvollzugsgesetz (gesetze-im-internet.de)",
      "url": "https://www.gesetze-im-internet.de/stvollzg/BJNR005810976.html"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Sinn und Zweck von Strafen: Straftheorien",
+     "url": "https://www.youtube.com/watch?v=3KHycv7SozA"
     }
    ]
   },
@@ -2311,7 +2560,13 @@
     "konsens"
    ],
    "personen": [],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Nietzsche: Perspektivismus und Wahrheit",
+     "url": "https://www.youtube.com/watch?v=fXfIkElDfdc"
+    }
+   ]
   },
   "wahrheitstheorien": {
    "name": "Wahrheitstheorien im Überblick",
@@ -2479,6 +2734,11 @@
      "typ": "video",
      "titel": "Video: Konsenstheorie",
      "url": "https://www.youtube.com/watch?v=hCaJCL-MOjA"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Habermas: Kommunikatives Handeln und Diskurs",
+     "url": "https://www.youtube.com/watch?v=kFBk59pwBuE"
     }
    ]
   },
@@ -2511,6 +2771,21 @@
      "typ": "tb",
      "titel": "TB Platons Ideenlehre",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/03.%20Wahrheit%20und%20Wirklichkeit/05.%20TB%20-%20Ideenlehre%20nach%20Platon.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Platon: Ideenlehre",
+     "url": "https://www.youtube.com/watch?v=ySzv4AnHBeA"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Platon: Sonnengleichnis",
+     "url": "https://www.youtube.com/watch?v=f3Wgzfvv2OM"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Platon: Liniengleichnis",
+     "url": "https://www.youtube.com/watch?v=iHDqGl-6DDs"
     }
    ]
   },
@@ -2540,6 +2815,11 @@
      "typ": "tb",
      "titel": "TB Platons Ideenlehre",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/03.%20Wahrheit%20und%20Wirklichkeit/05.%20TB%20-%20Ideenlehre%20nach%20Platon.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Platon: Höhlengleichnis",
+     "url": "https://www.youtube.com/watch?v=Ex1ZuBn5bO4"
     }
    ]
   },
@@ -2562,6 +2842,21 @@
      "typ": "ab",
      "titel": "AB Deduktive und induktive Schlussformen",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/03.%20Wahrheit%20und%20Wirklichkeit/08.%20AB%20-%20Induktion%20und%20Deduktion.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Grundbegriffe der Logik",
+     "url": "https://www.youtube.com/watch?v=zIciLgKZHpQ"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Gültige Argumente",
+     "url": "https://www.youtube.com/watch?v=DopuSxhE69Y"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Formale Fehlschlüsse",
+     "url": "https://www.youtube.com/watch?v=kQ6MQlC70E0"
     }
    ]
   },
@@ -2703,6 +2998,259 @@
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/03.%20Wahrheit%20und%20Wirklichkeit/13.%20AB%20-%20Wahrheit%20und%20Wissen.pdf"
     }
    ]
+  },
+  "glueck": {
+   "name": "Glück (Glücksbegriffe)",
+   "kurz": "Glück",
+   "icon": "sonne",
+   "erkl": "Das deutsche Wort **Glück** hat zwei Bedeutungen. **Zufallsglück** (engl. luck, lat. fortuna) ist das, was uns ohne eigenes Zutun widerfährt. **Lebensglück** (engl. happiness, griech. eudaimonia) meint ein **gelingendes, erfülltes Leben**, das man selbst mitgestalten kann. Die Philosophie fragt vor allem nach dem Lebensglück: **Worin besteht es**, und **wie erreicht man es**? Die Antworten reichen von der Lust (**Hedonismus**) über Tugend und Vernunft (**Eudaimonismus**, **Stoa**) bis zu Sinn und Selbstbestimmung. **Wilhelm Schmid** unterscheidet außerdem das kurze **Wohlfühlglück** vom **Glück der Fülle**, das auch schwere Zeiten einschließt.",
+   "beispiel": "Ein Lottogewinn ist Zufallsglück. Wer dagegen nach Jahren des Übens ein Instrument beherrscht und darin Erfüllung findet, erlebt Lebensglück.",
+   "achtung": "Zufallsglück kann man nicht erarbeiten, Lebensglück zum Teil schon. Und Glück ist nicht dasselbe wie ein **Glücksgefühl**: Ein gelingendes Leben kann auch Schmerz und Anstrengung enthalten.",
+   "positionen": "Die **moderne Glücksforschung** (Psychologie) misst die Lebenszufriedenheit. Sie zeigt z. B., dass gute **Beziehungen** mehr zum Glück beitragen als ein Einkommen oberhalb eines gewissen Niveaus.",
+   "links": [
+    "eudaimonismus",
+    "hedonismus-epikur",
+    "stoa",
+    "sinn",
+    "eudaimonia"
+   ],
+   "personen": [
+    "schmid",
+    "aristoteles",
+    "epikur"
+   ],
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Was uns wirklich glücklich macht (Glücksforschung)",
+     "url": "https://www.youtube.com/watch?v=Ucc31uLEzU4"
+    }
+   ]
+  },
+  "eudaimonismus": {
+   "name": "Eudaimonismus",
+   "kurz": "Eudaimonismus",
+   "icon": "stern",
+   "erkl": "Der **Eudaimonismus** ist die Lehre, dass das **gelingende Leben** (**Eudaimonia**) das höchste Ziel des Menschen ist und dass richtiges Handeln diesem Ziel dient. Sein klassischer Vertreter ist **Aristoteles**: Glück ist kein Gefühl und kein Besitz, sondern eine **Tätigkeit der Seele gemäß der Tugend**, ein ganzes Leben lang. Der Mensch wird glücklich, indem er seine besondere Fähigkeit, die **Vernunft**, gut gebraucht und **Tugenden** ausbildet. Dazu gehören auch **äußere Güter** in Maßen, z. B. Gesundheit und Freunde. Auch die **Stoa** und **Epikur** sind eudaimonistisch: Alle fragen, wie ein glückliches Leben gelingt, antworten aber unterschiedlich.",
+   "beispiel": "Eine Ärztin, die ihren Beruf mit Können und Hingabe ausübt, Freundschaften pflegt und ihr Leben klug gestaltet, lebt nach Aristoteles glücklich, auch wenn nicht jeder Tag angenehm ist.",
+   "achtung": "**Eudaimonismus** (Glück als Ziel des Lebens) nicht mit **Hedonismus** (Lust als Ziel) gleichsetzen. Die Eudaimonia ist mehr als Lust: Sie entsteht aus tugendhaftem Tätigsein.",
+   "positionen": "Kritik: Lässt sich Glück **für alle gleich** bestimmen? In der **Postmoderne** gibt es viele Lebensentwürfe, ein für alle verbindliches Lebensziel erscheint fraglich. **Kant** wendet ein, dass Glück als Grundlage der Moral ungeeignet ist, weil jeder etwas anderes darunter versteht.",
+   "links": [
+    "eudaimonia",
+    "tugenden",
+    "glueck",
+    "hedonismus-epikur",
+    "stoa"
+   ],
+   "personen": [
+    "aristoteles"
+   ],
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Aristoteles, Eudaimonia als höchstes Lebensziel",
+     "url": "https://www.youtube.com/watch?v=uYjR6BTsiiA"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Wie wir glücklich werden, Aristoteles’ Ethik (kurz)",
+     "url": "https://www.youtube.com/watch?v=wxIYrfbLFWc"
+    }
+   ]
+  },
+  "hedonismus-epikur": {
+   "name": "Hedonismus (Epikur)",
+   "kurz": "Hedonismus (Epikur)",
+   "icon": "herz",
+   "erkl": "Der **Hedonismus** (griech. hedone: Lust) sieht in der **Lust** das höchste Gut und im Vermeiden von **Unlust** den Weg zum Glück. Für **Epikur** ist Lust aber vor allem die **Abwesenheit von Schmerz**: körperliche **Schmerzfreiheit** (aponia) und seelische **Seelenruhe** (**ataraxia**). Deshalb rät er zu einem **einfachen, maßvollen Leben**: natürliche und notwendige Bedürfnisse (Essen, Trinken, Freundschaft) befriedigen, unnötige Begierden (Luxus, Ruhm, Macht) meiden. Entscheidend ist das **kluge Abwägen** von Lust und Unlust. Auch die **Angst vor dem Tod** ist für Epikur unbegründet: Wo der Tod ist, sind wir nicht, und wo wir sind, ist der Tod nicht.",
+   "beispiel": "Brot, Wasser und ein Abend mit Freunden machen nach Epikur glücklicher als ein Festessen, nach dem man sich schlecht fühlt oder für das man sich verschulden muss.",
+   "achtung": "Epikurs Hedonismus ist **kein Genuss ohne Grenzen**, das Bild vom „Epikureer“ als Schlemmer ist ein Missverständnis. Unterscheide ihn auch vom Hedonismus im **Utilitarismus** (Bentham): Dort geht es um das Glück **aller Betroffenen**, bei Epikur um das eigene gute Leben.",
+   "positionen": "Bei **Freud** steuert das **Lustprinzip** das Es, das Ich muss es mit dem Realitätsprinzip vereinbaren. Kritik: Ist ein Leben, das vor allem Schmerz vermeidet, wirklich erfüllt? **Nietzsche** hält Leid und Herausforderung für notwendig, damit der Mensch wachsen kann.",
+   "links": [
+    "hedonismus",
+    "glueck",
+    "eudaimonismus",
+    "stoa",
+    "es"
+   ],
+   "personen": [
+    "epikur",
+    "freud",
+    "nietzsche"
+   ],
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Epikur, Ethik: Wie wir (nicht) glücklich werden",
+     "url": "https://www.youtube.com/watch?v=F_0Mt8xGRno"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Epikur, Warum wir keine Angst haben müssen",
+     "url": "https://www.youtube.com/watch?v=G9zZJ0cUnT0"
+    }
+   ]
+  },
+  "stoa": {
+   "name": "Stoa (Seelenruhe und Gelassenheit)",
+   "kurz": "Stoa",
+   "icon": "schild",
+   "erkl": "Die **Stoa** ist eine antike Philosophenschule (Zenon, später **Seneca**, **Epiktet**, Mark Aurel). Glück liegt für sie in einem **Leben gemäß der Vernunft und der Natur**. Ziel ist die **Seelenruhe** (**ataraxia**) und die Freiheit von störenden Leidenschaften (**apatheia**). Der Schlüssel ist die Unterscheidung zwischen dem, **was in unserer Macht steht** (unsere Urteile, Wünsche, Haltungen), und dem, **was nicht in unserer Macht steht** (Körper, Besitz, Ruf, Schicksal). Nur die **Tugend** ist ein echtes Gut, alles Äußere ist **gleichgültig** (Adiaphora). Epiktet: Nicht die Dinge selbst beunruhigen uns, sondern unsere **Meinungen** über die Dinge.",
+   "beispiel": "Dein Zug fällt aus. Ändern kannst du das nicht. Ob du dich stundenlang ärgerst oder die Zeit zum Lesen nutzt, liegt aber in deiner Macht.",
+   "achtung": "**Apatheia** heißt nicht Gefühllosigkeit oder Gleichgültigkeit gegenüber anderen, sondern Freiheit von **übermäßigen Leidenschaften**, die auf Fehlurteilen beruhen. Die **ataraxia** gibt es bei Epikur und in der Stoa, aber unterschiedlich begründet: bei Epikur über die Lust, in der Stoa über die Tugend.",
+   "positionen": "Kritik: Die Stoa kann zu **Passivität** verleiten, wenn man Unrecht als „nicht in unserer Macht“ hinnimmt. Heute wirkt sie in der **Resilienz**forschung und in der kognitiven Verhaltenstherapie nach.",
+   "links": [
+    "glueck",
+    "eudaimonismus",
+    "hedonismus-epikur",
+    "resilienz",
+    "krise"
+   ],
+   "personen": [
+    "epiktet"
+   ],
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Stoa, Güterlehre: Warum Geld nicht glücklich macht",
+     "url": "https://www.youtube.com/watch?v=5-C6CraAfZ8"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Stoa, Theorie der Emotionen",
+     "url": "https://www.youtube.com/watch?v=RPX--LJRW_M"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Stoa, Tugendlehre: Glücklich durch Wissen",
+     "url": "https://www.youtube.com/watch?v=TFZHtNSMHnQ"
+    }
+   ]
+  },
+  "sinn": {
+   "name": "Sinn (Sinn des Lebens und Sinn im Leben)",
+   "kurz": "Sinn",
+   "icon": "kompass",
+   "erkl": "Die **Sinnfrage** fragt, wofür es sich zu leben lohnt. Man unterscheidet: Der **Sinn des Lebens** ist ein Sinn, der dem Leben **als Ganzem vorgegeben** ist, z. B. durch Gott, die Natur oder die Geschichte. Der **Sinn im Leben** ist das, was ein Mensch **selbst als sinnvoll erfährt** oder sich setzt: Beziehungen, Aufgaben, Werte, Ziele. Sinn ist eng mit **Glück** verbunden, aber nicht dasselbe: Etwas kann sinnvoll sein, ohne angenehm zu sein. Gerade in **Krisen** stellt sich die Sinnfrage oft neu.",
+   "beispiel": "Eine Pflegekraft erlebt anstrengende Nachtschichten nicht als glücklich, aber als sinnvoll, weil sie Menschen hilft. Ein religiöser Mensch sieht den Sinn seines Lebens in Gottes Plan, ein nichtreligiöser findet Sinn in Familie und Beruf.",
+   "achtung": "Unterscheide **Sinn des Lebens** (vorgegeben) und **Sinn im Leben** (selbst gefunden oder geschaffen). Wer sagt, das Leben habe keinen Sinn, meint oft nur den ersten.",
+   "positionen": "Ob es einen vorgegebenen Sinn gibt, ist umstritten: **Religionen** bejahen es, **Existenzialisten** wie Camus und Sartre verneinen es. Für sie muss der Mensch sich seinen Sinn selbst schaffen (siehe Sinnkonzeptionen).",
+   "links": [
+    "sinnkonzeptionen",
+    "glueck",
+    "krise",
+    "postmoderne"
+   ],
+   "personen": [
+    "frankl",
+    "camus",
+    "schmid"
+   ],
+   "material": []
+  },
+  "sinnkonzeptionen": {
+   "name": "Sinnkonzeptionen (Frankl, Camus, Sartre, Nietzsche)",
+   "kurz": "Sinnkonzeptionen",
+   "icon": "buch",
+   "erkl": "Wichtige Antworten auf die Sinnfrage: **Religiöse Sinnkonzeptionen**: Der Sinn ist durch Gott vorgegeben (z. B. Leben nach Gottes Willen, Hoffnung auf Erlösung). **Viktor Frankl** (Logotherapie): Der Mensch hat einen **Willen zum Sinn**. Sinn kann man nicht erfinden, sondern muss ihn **finden**, und zwar auf drei Wegen: durch **schöpferische Werte** (etwas tun oder schaffen), **Erlebniswerte** (etwas oder jemanden lieben) und **Einstellungswerte** (die Haltung gegenüber unabänderlichem Leid). **Albert Camus**: Die Welt schweigt auf unsere Frage nach Sinn, daraus entsteht das **Absurde**. Die Antwort ist die **Revolte**: das Leben trotzdem bewusst bejahen. **Jean-Paul Sartre**: Die **Existenz geht der Essenz voraus**. Der Mensch ist „zur Freiheit verurteilt“ und gibt seinem Leben durch seine Entscheidungen selbst Sinn. **Friedrich Nietzsche**: Nach dem „Tod Gottes“ droht der **Nihilismus**. Der Mensch soll neue Werte schaffen und sein Leben bejahen (**amor fati**).",
+   "beispiel": "Frankl überlebte mehrere Konzentrationslager. Er beobachtete, dass Mitgefangene, die eine Aufgabe oder einen geliebten Menschen vor Augen hatten, eher durchhielten. Selbst in auswegloser Lage bleibt die Freiheit, sich zu seinem Leid einzustellen. Camus zeigt das Absurde am Mythos des **Sisyphos**, der ewig einen Stein den Berg hinaufrollt, und folgert, man müsse sich Sisyphos als glücklichen Menschen vorstellen.",
+   "achtung": "Camus’ Absurdes ist **kein Aufruf zur Verzweiflung**: Er lehnt Resignation und Selbstmord gerade ab und setzt auf die bewusste Revolte. Außerdem gilt: Frankl will Sinn **finden**, Sartre will ihn **selbst setzen**.",
+   "positionen": "Religiöse Konzeptionen und Frankl gehen von einem Sinn aus, den man **entdecken** kann. Existenzialismus und Nietzsche sehen den Menschen als **Schöpfer** seines Sinns. Kritik am Existenzialismus: Überfordert die radikale Freiheit den Einzelnen, gerade in der **Postmoderne** mit ihren unzähligen Möglichkeiten?",
+   "links": [
+    "sinn",
+    "krise",
+    "resilienz",
+    "postmoderne",
+    "freiheit"
+   ],
+   "personen": [
+    "frankl",
+    "camus",
+    "sartre",
+    "nietzsche"
+   ],
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Die Philosophie des Absurden (Camus)",
+     "url": "https://www.youtube.com/watch?v=Plg1zpEQJQk"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Der Mensch ist zur Freiheit verurteilt (Sartre)",
+     "url": "https://www.youtube.com/watch?v=hWmn7wHZGKg"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Nietzsche, Nihilismus",
+     "url": "https://www.youtube.com/watch?v=pDBtdoQG78E"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Nietzsche, Ewige Wiederkunft und Amor Fati",
+     "url": "https://www.youtube.com/watch?v=-I3kDdgRHXM"
+    }
+   ]
+  },
+  "postmoderne": {
+   "name": "Postmoderne",
+   "kurz": "Postmoderne",
+   "icon": "medien",
+   "erkl": "**Postmoderne** bezeichnet eine Zeit und eine Denkweise nach der **Moderne**. Die Moderne vertraute auf Vernunft, Fortschritt und allgemeingültige Ordnungen. **Jean-François Lyotard** diagnostiziert dagegen das **Ende der großen Erzählungen**: Umfassende Deutungen wie Religion, Fortschrittsglaube oder Marxismus überzeugen nicht mehr alle. An ihre Stelle tritt eine **Vielfalt** gleichberechtigter Lebensformen, Werte und Wahrheiten (**Pluralismus**). Für die eigene Lebensgestaltung heißt das: Traditionen lösen sich auf, vor dem Einzelnen liegt ein **Markt der Möglichkeiten**, und er muss Identität und Sinn **selbst wählen**.",
+   "beispiel": "Früher waren Beruf, Wohnort, Religion und Familienform oft durch die Herkunft vorgezeichnet. Heute kann man studieren, umschulen, ins Ausland ziehen, in einer Patchworkfamilie leben oder ohne Religion aufwachsen: Jede Wahl ist möglich, aber auch nötig.",
+   "achtung": "Postmoderne heißt **nicht einfach „Gegenwart“** oder „alles ist erlaubt“. Gemeint ist der Verlust allgemein verbindlicher Deutungen und die daraus folgende Vielfalt.",
+   "positionen": "Chance: **Freiheit** und **Selbstbestimmung** wie nie zuvor. Gefahr: **Überforderung**, Orientierungslosigkeit, Druck zur ständigen Selbstoptimierung und **Narzissmus**. Kritiker sehen außerdem die Gefahr eines **Relativismus**, in dem es keine gemeinsamen Maßstäbe mehr gibt.",
+   "links": [
+    "sinn",
+    "sinnkonzeptionen",
+    "wahrheit-kulturen",
+    "krise"
+   ],
+   "personen": [
+    "lyotard"
+   ],
+   "material": []
+  },
+  "krise": {
+   "name": "Krise",
+   "kurz": "Krise",
+   "icon": "puls",
+   "erkl": "Eine **Krise** (griech. krisis: Entscheidung, Wendepunkt) ist eine Situation, in der das **gewohnte Leben** und die bisherigen Bewältigungsstrategien **nicht mehr tragen**. Krisen können von außen kommen (Krankheit, Tod eines nahestehenden Menschen, Trennung, Arbeitslosigkeit) oder als **Lebenskrisen** an Übergängen entstehen (z. B. Schulende, Lebensmitte). Typisch sind **Verunsicherung**, Kontrollverlust und die Frage nach dem **Sinn**. Als **Wendepunkt** zwingt die Krise zu einer Entscheidung und kann auch zu **Wachstum** führen.",
+   "beispiel": "Nach dem Abitur fällt der gewohnte Schulalltag weg. Wer nicht weiß, was er werden will, fühlt sich vielleicht leer und orientierungslos. Diese Übergangskrise ist zugleich die Chance, den eigenen Weg bewusst zu wählen.",
+   "achtung": "Krise ist **nicht nur negativ**: Der Begriff meint ursprünglich den Entscheidungspunkt, an dem sich etwas zum Guten oder Schlechten wendet.",
+   "positionen": "Die Krise wird philosophisch unterschiedlich gedeutet: Die **Stoa** sieht in ihr eine Prüfung der eigenen Urteile, **Frankl** eine Chance zur Sinnfindung durch Einstellungswerte, **Camus** die Begegnung mit dem Absurden. Wie Menschen Krisen bewältigen, untersucht die **Resilienz**forschung.",
+   "links": [
+    "resilienz",
+    "sinn",
+    "sinnkonzeptionen",
+    "stoa"
+   ],
+   "personen": [
+    "frankl",
+    "camus"
+   ],
+   "material": []
+  },
+  "resilienz": {
+   "name": "Resilienz",
+   "kurz": "Resilienz",
+   "icon": "hand",
+   "erkl": "**Resilienz** (lat. resilire: zurückspringen) ist die **psychische Widerstandskraft**: die Fähigkeit, **Krisen zu bewältigen**, an ihnen nicht zu zerbrechen, sich zu erholen oder sogar daran zu wachsen. Resilienz ist **nicht einfach angeboren**, sondern kann **gestärkt** werden. Als **Schutzfaktoren** gelten u. a. tragfähige **Beziehungen**, die **Akzeptanz** dessen, was nicht zu ändern ist, **Optimismus**, das Gefühl, selbst etwas bewirken zu können (**Selbstwirksamkeit**), und die Fähigkeit, im Erlebten einen **Sinn** zu sehen.",
+   "beispiel": "Zwei Schüler fallen durch dieselbe Prüfung. Der eine gibt auf. Die andere spricht mit Freunden, sieht die Prüfung als Lernerfahrung, plant die Wiederholung und besteht. Sie zeigt Resilienz.",
+   "achtung": "Resilient sein heißt **nicht**, keine Krisen oder keine negativen Gefühle zu haben, sondern mit ihnen umgehen zu können. Resilienz ist auch **keine reine Privatsache**: Unterstützung durch andere ist ein zentraler Schutzfaktor.",
+   "positionen": "Philosophische Wurzeln: die **Stoa** (Veränderbares von Unveränderbarem unterscheiden), **Frankl** (Einstellungswerte) und **Nietzsche** („Was mich nicht umbringt, macht mich stärker“). Kritik: Wer nur Resilienz fordert, schiebt die Verantwortung leicht dem Einzelnen zu, statt **krankmachende Verhältnisse** zu ändern.",
+   "links": [
+    "krise",
+    "stoa",
+    "sinnkonzeptionen",
+    "sinn"
+   ],
+   "personen": [
+    "frankl",
+    "epiktet",
+    "nietzsche"
+   ],
+   "material": []
   }
  },
  "personen": {
@@ -2760,9 +3308,10 @@
     "kardinaltugenden",
     "seelenlehre",
     "vernunft",
-    "ideenlehre"
+    "ideenlehre",
+    "eudaimonismus"
    ],
-   "auch": "Bei den Lebensentwürfen begegnet dir Aristoteles beim Thema Glück (Eudämonismus)."
+   "auch": ""
   },
   "hoeffe": {
    "name": "Otfried Höffe",
@@ -2892,7 +3441,8 @@
     "ich",
     "ueber-ich",
     "triebe",
-    "abwehrmechanismus"
+    "abwehrmechanismus",
+    "hedonismus-epikur"
    ],
    "auch": "Freuds Menschenbild ist eine Form des psychischen Determinismus. Mit Dahrendorf ist er verbindliche Abiturvorgabe 2027."
   },
@@ -3028,6 +3578,89 @@
    "begriffe": [
     "falsifikation",
     "induktion"
+   ],
+   "auch": ""
+  },
+  "epikur": {
+   "name": "Epikur",
+   "daten": "341 bis 270 v. Chr.",
+   "idee": "Griechischer Philosoph, gründete in Athen eine Schule im „**Garten**“. Er vertritt einen **gemäßigten Hedonismus**: Glück ist **Lust**, verstanden als **Schmerzfreiheit** und **Seelenruhe** (ataraxia). Man erreicht es durch ein **einfaches Leben**, **Freundschaft** und die Befreiung von der **Angst vor dem Tod** und vor den Göttern.",
+   "begriffe": [
+    "hedonismus-epikur",
+    "glueck"
+   ],
+   "auch": ""
+  },
+  "epiktet": {
+   "name": "Epiktet",
+   "daten": "um 50 bis um 138 n. Chr.",
+   "idee": "Griechischer Philosoph der **Stoa**, war als junger Mann **Sklave**. Kern seiner Lehre: Wir sollen unterscheiden, **was in unserer Macht steht** (unsere Urteile und Haltungen) und was nicht. Nicht die Dinge beunruhigen uns, sondern unsere **Meinungen** über sie. So erreicht man **Seelenruhe** und innere **Freiheit**.",
+   "begriffe": [
+    "stoa",
+    "resilienz"
+   ],
+   "auch": ""
+  },
+  "camus": {
+   "name": "Albert Camus",
+   "daten": "1913 bis 1960",
+   "idee": "Französischer Schriftsteller und Philosoph (Literaturnobelpreis 1957). Der Mensch sucht nach Sinn, die Welt schweigt: Daraus entsteht das **Absurde**. Die richtige Antwort ist weder die Hoffnung auf ein Jenseits noch der Selbstmord, sondern die **Revolte**: das Leben bewusst und trotzdem zu bejahen („**Der Mythos des Sisyphos**“).",
+   "begriffe": [
+    "sinnkonzeptionen",
+    "sinn",
+    "krise"
+   ],
+   "auch": ""
+  },
+  "sartre": {
+   "name": "Jean-Paul Sartre",
+   "daten": "1905 bis 1980",
+   "idee": "Französischer Philosoph, Hauptvertreter des **Existenzialismus**. Beim Menschen **geht die Existenz der Essenz voraus**: Es gibt kein vorgegebenes Wesen, der Mensch ist „**zur Freiheit verurteilt**“ und muss sich durch seine Entscheidungen selbst entwerfen. Daraus folgt eine umfassende **Verantwortung**.",
+   "begriffe": [
+    "sinnkonzeptionen",
+    "freiheit"
+   ],
+   "auch": ""
+  },
+  "nietzsche": {
+   "name": "Friedrich Nietzsche",
+   "daten": "1844 bis 1900",
+   "idee": "Deutscher Philosoph. Er verkündet den „**Tod Gottes**“: Die christlichen Werte verlieren ihre Kraft, es droht der **Nihilismus**. Der Mensch soll neue Werte schaffen, das Leben mit allem Leid bejahen (**amor fati**) und über sich hinauswachsen (**Übermensch**).",
+   "begriffe": [
+    "sinnkonzeptionen",
+    "hedonismus-epikur",
+    "resilienz"
+   ],
+   "auch": ""
+  },
+  "frankl": {
+   "name": "Viktor E. Frankl",
+   "daten": "1905 bis 1997",
+   "idee": "Österreichischer Psychiater und Neurologe, überlebte mehrere **Konzentrationslager**. Begründer der **Logotherapie**: Der Mensch hat einen **Willen zum Sinn**. Sinn kann in jeder Lage gefunden werden, durch **schöpferische Werte**, **Erlebniswerte** und **Einstellungswerte** („… trotzdem Ja zum Leben sagen“).",
+   "begriffe": [
+    "sinnkonzeptionen",
+    "sinn",
+    "krise",
+    "resilienz"
+   ],
+   "auch": ""
+  },
+  "lyotard": {
+   "name": "Jean-François Lyotard",
+   "daten": "1924 bis 1998",
+   "idee": "Französischer Philosoph. In „**Das postmoderne Wissen**“ (1979) beschreibt er die **Postmoderne** als Zeit nach dem **Ende der großen Erzählungen**: Umfassende Deutungen der Welt verlieren ihre Glaubwürdigkeit, an ihre Stelle tritt eine **Vielfalt** von Perspektiven.",
+   "begriffe": [
+    "postmoderne"
+   ],
+   "auch": ""
+  },
+  "schmid": {
+   "name": "Wilhelm Schmid",
+   "daten": "geb. 1953",
+   "idee": "Deutscher Philosoph der **Lebenskunst**. Er unterscheidet drei Arten von Glück: **Zufallsglück**, **Wohlfühlglück** (angenehme Momente) und das **Glück der Fülle**, das auch Schmerz und Traurigkeit umfasst. Wichtiger als das Glück ist für ihn der **Sinn**.",
+   "begriffe": [
+    "glueck",
+    "sinn"
    ],
    "auch": ""
   }
