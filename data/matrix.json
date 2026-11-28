@@ -1220,7 +1220,23 @@
     "biotechnologie"
    ],
    "personen": [],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Pränataldiagnostik (simpleclub)",
+     "url": "https://www.youtube.com/watch?v=1oTO4w8QbeY"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Warum Pränataldiagnostik auch schaden kann (Quarks)",
+     "url": "https://www.youtube.com/watch?v=mTlm7Uq04EA"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Trisomie 21: Diese Statistik sollten Schwangere kennen (Quarks)",
+     "url": "https://www.youtube.com/watch?v=zq1Nt2Bvr_E"
+    }
+   ]
   },
   "sterbehilfe": {
    "name": "Sterbehilfe: Überblick",
@@ -1325,6 +1341,11 @@
      "typ": "tb",
      "titel": "TB Arten der Sterbehilfe",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/02.%20Ethik/12.TB%20-Arten%20der%20Sterbehilfe%20.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Sterbebegleitung: So sollen Sterbenskranke besser sterben können (Quarks)",
+     "url": "https://www.youtube.com/watch?v=JNqpxiVgd5c"
     }
    ]
   },
@@ -1422,7 +1443,23 @@
     "dammbruch"
    ],
    "personen": [],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Neue Gentechnik: Die CRISPR/Cas-Methode (Quarks)",
+     "url": "https://www.youtube.com/watch?v=jI4egsX27-Q"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Gentechnik könnte seine tödliche Krankheit heilen (Quarks)",
+     "url": "https://www.youtube.com/watch?v=Q4k8Cz-YtEM"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Gentechnik-Experiment: „Wie hätten Sie gerne Ihr Kind?“ (Quarks)",
+     "url": "https://www.youtube.com/watch?v=9Aaj7sR5_Y8"
+    }
+   ]
   },
   "pid": {
    "name": "Präimplantationsdiagnostik (PID)",
@@ -1576,6 +1613,11 @@
      "typ": "ab",
      "titel": "Hausaufgabe Anthropologische Differenz",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/01.Anthropologie/02.%20HA%20-%20Anthropologische%20Differenz%20.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Sind wir die Krone der Schöpfung? (Quarks)",
+     "url": "https://www.youtube.com/watch?v=gI03x0gunB4"
     }
    ]
   },
@@ -2417,6 +2459,11 @@
      "typ": "web",
      "titel": "Die Rollentheorie (bpb)",
      "url": "https://www.bpb.de/lernen/angebote/grafstat/krise-und-sozialisation/240816/die-rollentheorie/"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Drängen wir Kinder in Geschlechterrollen? Ein Experiment (Quarks)",
+     "url": "https://www.youtube.com/watch?v=nCYP9Nxw2s4"
     }
    ]
   },
@@ -2441,6 +2488,11 @@
      "typ": "ab",
      "titel": "AB Homo sociologicus",
      "url": "https://kgslaatzen.eu/iserv/file/-/Groups/Sek2%207wn71%20KUG/01.Anthropologie/10.%20AB%20-%20Homo%20Sociologicus.pdf"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Das Asch-Experiment: So manipuliert uns die Gruppe (Quarks)",
+     "url": "https://www.youtube.com/watch?v=I40g6U3K7hc"
     }
    ]
   },
@@ -2485,7 +2537,18 @@
    "personen": [
     "rensch"
    ],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Evolution, Mutation, Selektion: Wie geht das? (Quarks)",
+     "url": "https://www.youtube.com/watch?v=Ro74-BHLcaY"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Darum hat sich der Homo sapiens durchgesetzt (Quarks)",
+     "url": "https://www.youtube.com/watch?v=zf591BzyTMU"
+    }
+   ]
   },
   "sein-sollen": {
    "name": "Sein-Sollen-Fehlschluss",
@@ -2739,6 +2802,11 @@
      "typ": "video",
      "titel": "Video: Habermas: Kommunikatives Handeln und Diskurs",
      "url": "https://www.youtube.com/watch?v=kFBk59pwBuE"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Das Asch-Experiment: Warum Mehrheit nicht Wahrheit ist (Quarks)",
+     "url": "https://www.youtube.com/watch?v=I40g6U3K7hc"
     }
    ]
   },
@@ -3024,6 +3092,11 @@
      "typ": "video",
      "titel": "Video: Was uns wirklich glücklich macht (Glücksforschung)",
      "url": "https://www.youtube.com/watch?v=Ucc31uLEzU4"
+    },
+    {
+     "typ": "video",
+     "titel": "Video: Sozialexperiment: Wie Kontakt uns glücklich macht (Quarks)",
+     "url": "https://www.youtube.com/watch?v=VxtyeiNvB24"
     }
    ]
   },
@@ -3229,7 +3302,13 @@
     "frankl",
     "camus"
    ],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Sinnkrise in den 30ern: Woran liegt es wirklich? (Quarks)",
+     "url": "https://www.youtube.com/watch?v=uhbdHQ02J8Y"
+    }
+   ]
   },
   "resilienz": {
    "name": "Resilienz",
@@ -3250,7 +3329,13 @@
     "epiktet",
     "nietzsche"
    ],
-   "material": []
+   "material": [
+    {
+     "typ": "video",
+     "titel": "Video: Resilienz: Samuel Koch und seine starke Psyche (Quarks)",
+     "url": "https://www.youtube.com/watch?v=ESsur3vtI0Q"
+    }
+   ]
   }
  },
  "personen": {
